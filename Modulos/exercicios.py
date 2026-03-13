@@ -22,4 +22,4 @@ print(calendar.isleap(2018)) # False
 
 print(calendar.weekday(1992,5,22)) # Quinta
 
-print(calendar.prmonth(2000,7)) # Sabado
+print(calendar.monthrange(2000,7)) # Sabado
